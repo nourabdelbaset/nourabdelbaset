@@ -1,54 +1,45 @@
-# أهلًا، أنا نور أحمد عبد الباسط 👋
+# Nour Ahmed AbdElBaset
 
-طالب من مصر، بتعلم **Python** و**الأمن السيبراني**، وبحب أبني أدوات وبوتات تحل مشاكل حقيقية.
+## Student | Python & Cybersecurity | Building Tools and Bots
 
-## 🚀 مشاريعي
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=2DD4BF&center=false&vCenter=true&width=600&lines=Python+Developer+in+the+Making;Cybersecurity+Student;Building+Tools+and+Bots)
 
-- **[PyForge](https://github.com/nourabdelbaset/PyForge)** — تطبيق بيحوّل مشاريع Python لتطبيقات أندرويد (APK) وبرامج ويندوز (EXE) من الموبايل أو الكمبيوتر، وبيدعم tkinter وturtle والمشاريع متعددة الملفات.
-- **[Track Cash](https://github.com/nourabdelbaset/Track-Cash)** — تطبيق بسيط لتتبع مصاريفك اليومية، متاح للأندرويد (APK) والويندوز (EXE).
+I am a student from Egypt learning **Python** and **cybersecurity**. I build practical tools and bots that solve real problems, and I turn my Python projects into Android and Windows apps that anyone can download and use.
 
-
-## 🛠️ مهاراتي
-
-- **البرمجة:** Python · Tkinter
-- **الأنظمة والأدوات:** Termux · Windows · PowerShell
-- **الأمن السيبراني:** Nmap · Ethical Hacking
-- **الشبكات:** DHCP · NAT · MikroTik · OpenWrt
-
-## 🎓 شهاداتي
-
-10 شهادات من Cisco Networking Academy وHP LIFE في الأمن السيبراني والشبكات والدعم الفني والذكاء الاصطناعي.
-
-## 📫 تواصل معايا
-
-- 🌐 الموقع: [nour.is-a.dev](https://nour.is-a.dev)
-- 💼 LinkedIn: [nour-abdelbaset](https://www.linkedin.com/in/nour-abdelbaset-544748316)
-- 📧 الإيميل: nourabdelbaset36@gmail.com
+📍 Based in Egypt
 
 ---
 
-# Hi, I'm Nour Ahmed AbdElBaset 👋
+## 🚀 Featured Projects
 
-A student from Egypt learning **Python** and **cybersecurity**, and I love building tools and bots that solve real problems.
+- **[PyForge](https://github.com/nourabdelbaset/PyForge)** ![stars](https://img.shields.io/github/stars/nourabdelbaset/PyForge?style=flat-square&label=stars) converts Python projects into Android APKs and single-file Windows EXEs, right from your phone or PC. Supports tkinter, turtle, and multi-file projects.
+- **[Track Cash](https://github.com/nourabdelbaset/Track-Cash)** ![stars](https://img.shields.io/github/stars/nourabdelbaset/Track-Cash?style=flat-square&label=stars) a simple daily expense tracker for Android and Windows, built with Python and packaged with PyForge.
 
-## 🚀 My Projects
+---
 
-- **[PyForge](https://github.com/nourabdelbaset/PyForge)** — An app that converts Python projects into Android APKs and Windows EXEs from your phone or PC, supporting tkinter, turtle, and multi-file projects.
-- **[Track Cash](https://github.com/nourabdelbaset/Track-Cash)** — A simple daily expense tracker, available for Android (APK) and Windows (EXE).
+## 🛠️ Tech Stack & Tools
 
-## 🛠️ My Skills
+![Skills](https://skillicons.dev/icons?i=python,linux,windows,git,github,vscode)
 
 - **Programming:** Python · Tkinter
 - **Systems & Tools:** Termux · Windows · PowerShell
 - **Cybersecurity:** Nmap · Ethical Hacking
 - **Networking:** DHCP · NAT · MikroTik · OpenWrt
 
-## 🎓 My Certificates
+---
 
-10 certificates from Cisco Networking Academy and HP LIFE in cybersecurity, networking, IT support, and AI.
+## 🔗 Connect With Me
 
-## 📫 Contact Me
+[![Website](https://img.shields.io/badge/Website-nour.is--a.dev-0ea5a4?style=for-the-badge)](https://nour.is-a.dev)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nour-abdelbaset-544748316)
+[![Email](https://img.shields.io/badge/Email-Contact_Me-ea4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nourabdelbaset36@gmail.com)
 
-- 🌐 Website: [nour.is-a.dev](https://nour.is-a.dev)
-- 💼 LinkedIn: [nour-abdelbaset](https://www.linkedin.com/in/nour-abdelbaset-544748316)
-- 📧 Email: nourabdelbaset36@gmail.com
+---
+
+## 📊 GitHub Analytics
+
+![GitHub Streak](https://streak-stats.demolab.com?user=nourabdelbaset&theme=dark&hide_border=true)
+
+---
+
+💡 *I don't just learn tools, I build with them.*
