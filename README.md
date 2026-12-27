@@ -5,6 +5,8 @@
 ## 🚀 مشاريعي
 
 - **[PyForge](https://github.com/nourabdelbaset/PyForge)** — تطبيق بيحوّل مشاريع Python لتطبيقات أندرويد (APK) وبرامج ويندوز (EXE) من الموبايل أو الكمبيوتر، وبيدعم tkinter وturtle والمشاريع متعددة الملفات.
+- **[Track Cash](https://github.com/nourabdelbaset/Track-Cash)** — تطبيق بسيط لتتبع مصاريفك اليومية، متاح للأندرويد (APK) والويندوز (EXE).
+
 
 ## 🛠️ مهاراتي
 
