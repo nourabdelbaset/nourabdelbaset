@@ -34,6 +34,7 @@ A student from Egypt learning **Python** and **cybersecurity**, and I love build
 ## 🚀 My Projects
 
 - **[PyForge](https://github.com/nourabdelbaset/PyForge)** — An app that converts Python projects into Android APKs and Windows EXEs from your phone or PC, supporting tkinter, turtle, and multi-file projects.
+- **[Track Cash](https://github.com/nourabdelbaset/Track-Cash)** — A simple daily expense tracker, available for Android (APK) and Windows (EXE).
 
 ## 🛠️ My Skills
 
