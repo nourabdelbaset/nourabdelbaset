@@ -2,7 +2,7 @@
 
 ## Student | Python & Cybersecurity | Building Tools and Bots
 
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=2DD4BF&center=false&vCenter=true&width=600&lines=Python+Developer+in+the+Making;Cybersecurity+Student;Building+Tools+and+Bots)
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=2DD4BF&center=false&vCenter=true&width=600&lines=Student;Cybersecurity+and+Python;Building+Tools+and+Bots)
 
 I am a student from Egypt learning **Python** and **cybersecurity**. I build practical tools and bots that solve real problems, and I turn my Python projects into Android and Windows apps that anyone can download and use.
 
@@ -42,4 +42,4 @@ I am a student from Egypt learning **Python** and **cybersecurity**. I build pra
 
 ---
 
-💡 *I don't just learn tools, I build with them.*
+💡 *More updates, fewer bugs.*
